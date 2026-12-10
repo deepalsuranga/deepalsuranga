@@ -1,10 +1,15 @@
 <div align="center">
   <img width="100%" alt="Indigo and teal portfolio banner" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:172554,55:4338CA,100:0F766E&amp;height=130&amp;section=header" />
   <h1>Deepal Suranga Weerasuriya</h1>
-  <p><strong>Business Strategist · DeepMonth Concept Creator · Founder of FSC LLC</strong></p>
-  <p>I design planning frameworks and build software for business operations, from annual planning to day-to-day sales and order management.</p>
-  <p><a href="#deepmonth"><strong>DeepMonth ↓</strong></a> &nbsp;·&nbsp; <a href="https://epixerp.com/"><strong>Epix ERP ↗</strong></a> &nbsp;·&nbsp; <a href="#current-work">Current work</a> &nbsp;·&nbsp; <a href="#technology-journey">Technology journey</a> &nbsp;·&nbsp; <a href="#public-projects">Public projects</a></p>
+  <p><strong>Tech Entrepreneur · Business Strategist · AI Researcher · DeepMonth Concept Creator</strong></p>
+  <p>I’m a software professional with roots in Sri Lanka. I lead enterprise software and digital transformation initiatives across South Asia, North America, and the Middle East.</p>
+  <p><a href="#ventures-and-research">Ventures &amp; research</a> &nbsp;·&nbsp; <a href="#deepmonth"><strong>DeepMonth ↓</strong></a> &nbsp;·&nbsp; <a href="https://epixerp.com/"><strong>Epix ERP ↗</strong></a> &nbsp;·&nbsp; <a href="#current-work">Current work</a> &nbsp;·&nbsp; <a href="#technology-journey">Technology journey</a> &nbsp;·&nbsp; <a href="#public-projects">Public projects</a></p>
 </div>
+
+## Ventures and research
+
+- **Enterprise leadership.** I’m the founder and executive lead of **FSC LLC (USA)** and **DORO (UAE)**. My work focuses on scalable enterprise software, AI workflows, and digital transformation across Sri Lanka, North America, and the Middle East.
+- **Applied research.** I explore how AI workflows can support business operations. My technical background also includes IoT and open-source hardware.
 
 ## DeepMonth
 
@@ -13,6 +18,8 @@
 - **Plan in equal cycles.** Organize annual priorities into 13 cycles of 28 days, with a separate reset day.
 - **Review before you reset.** Use four practices to close one cycle and prepare the next — Reflect, Reset, Redesign, and Deep Work.
 - **Make room for strategic work.** Set aside time to review progress, rethink priorities, and develop ideas that need uninterrupted attention.
+
+My wider work on productivity and life design includes the **Deep Time initiative** and the **Deepra 3 Engine**.
 
 [**Explore the DeepMonth framework ↗**](https://deepmonth.org/) · [**Open Deepra 3 ↗**](https://save.deepmonth.org/)
 

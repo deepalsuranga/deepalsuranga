@@ -1,12 +1,22 @@
 <div align="center">
   <img width="100%" alt="Indigo and teal portfolio banner" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:172554,55:4338CA,100:0F766E&amp;height=130&amp;section=header" />
   <h1>Deepal Suranga Weerasuriya</h1>
-  <p><strong>Software Developer · Founder of FSC LLC</strong></p>
-  <p>I build software for business operations, from ERP and point of sale to e-commerce and mobile apps.</p>
-  <p><a href="https://epixerp.com/"><strong>Epix ERP ↗</strong></a> &nbsp;·&nbsp; <a href="#current-work">Current work</a> &nbsp;·&nbsp; <a href="#technology-journey">Technology journey</a> &nbsp;·&nbsp; <a href="#public-projects">Public projects</a></p>
+  <p><strong>Business Strategist · DeepMonth Concept Creator · Founder of FSC LLC</strong></p>
+  <p>I design planning frameworks and build software for business operations, from annual planning to day-to-day sales and order management.</p>
+  <p><a href="#deepmonth"><strong>DeepMonth ↓</strong></a> &nbsp;·&nbsp; <a href="https://epixerp.com/"><strong>Epix ERP ↗</strong></a> &nbsp;·&nbsp; <a href="#current-work">Current work</a> &nbsp;·&nbsp; <a href="#technology-journey">Technology journey</a> &nbsp;·&nbsp; <a href="#public-projects">Public projects</a></p>
 </div>
 
-## Featured project
+## DeepMonth
+
+**A 13-month planning framework I created for entrepreneurs, creators, and teams.** DeepMonth gives each planning cycle the same four-week structure and dedicates the final cycle to reflection, recovery, and focused work.
+
+- **Plan in equal cycles.** Organize annual priorities into 13 cycles of 28 days, with a separate reset day.
+- **Review before you reset.** Use four practices to close one cycle and prepare the next — Reflect, Reset, Redesign, and Deep Work.
+- **Make room for strategic work.** Set aside time to review progress, rethink priorities, and develop ideas that need uninterrupted attention.
+
+[**Explore the DeepMonth framework ↗**](https://deepmonth.org/) · [**Open Deepra 3 ↗**](https://save.deepmonth.org/)
+
+## Featured software
 
 ### Epix ERP
 

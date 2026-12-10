@@ -9,6 +9,7 @@
 ## Ventures and research
 
 - **Enterprise leadership.** Founder and executive lead of **FSC LLC (USA)** and **DORO (UAE)**. My work focuses on scalable enterprise software, AI workflows, and digital transformation across Sri Lanka, North America, and the Middle East.
+- **Droot LLC.** Owner of a software company building fintech and productivity applications for a global audience.
 - **Applied research.** I explore how AI workflows can support business operations. My technical background also includes IoT and open-source hardware.
 
 ## DeepMonth

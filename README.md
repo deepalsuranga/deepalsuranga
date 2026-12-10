@@ -1,42 +1,55 @@
 <div align="center">
-<h1>Deepal Suranga Weerasuriya</h1>
-<p><strong>Software Developer · Founder of FSC LLC</strong></p>
-<p>I build ERP and e-commerce software and explore how mobile apps, connected devices, and applied AI can support business operations.</p>
-<p><a href="https://epixerp.com/">Explore Epix ERP ↗</a> · <a href="#current-work">Current work ↓</a> · <a href="#public-projects">Public projects ↓</a></p>
+  <img width="100%" alt="Indigo and teal portfolio banner" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:172554,55:4338CA,100:0F766E&amp;height=130&amp;section=header" />
+  <h1>Deepal Suranga Weerasuriya</h1>
+  <p><strong>Software Developer · Founder of FSC LLC</strong></p>
+  <p>I build software for business operations, from ERP and point of sale to e-commerce and mobile apps.</p>
+  <p><a href="https://epixerp.com/"><strong>Epix ERP ↗</strong></a> &nbsp;·&nbsp; <a href="#current-work">Current work</a> &nbsp;·&nbsp; <a href="#technology-journey">Technology journey</a> &nbsp;·&nbsp; <a href="#public-projects">Public projects</a></p>
 </div>
 
----
+## Featured project
+
+### Epix ERP
+
+Business software for point of sale and enterprise resource planning, focused on everyday business operations.
+
+[**Explore Epix ERP ↗**](https://epixerp.com/)
 
 ## Current work
 
-Some of my active development happens in private repositories. Here’s what I work on and the technologies I use across projects and prototypes.
+Some of this work lives in private repositories. These summaries cover the features and technology I work with across projects and prototypes.
 
-| Focus | What I work on | Technologies |
+| Focus | What I build | Stack |
 | :--- | :--- | :--- |
-| **ERP & e-commerce** | Point-of-sale, order management, and web interfaces for business workflows. | PHP · JavaScript · Tailwind CSS |
-| **Web apps & cloud data** | Google sign-in, custom authentication domains, and role-based access to app data. | Next.js · Firebase Auth · Cloud Firestore |
-| **Cross-platform mobile** | Prototyping mobile interfaces and integrating authentication across platforms. | React Native · Expo · Flutter · Dart |
+| **ERP & e-commerce** | POS workflows, order management, and web interfaces for business operations. | PHP · JavaScript · Tailwind CSS |
+| **Cloud web apps** | Google sign-in, authentication on custom domains, and role-based access to app data. | Next.js · Firebase Auth · Firestore |
+| **Cross-platform mobile** | Mobile prototypes with shared interfaces and authentication across platforms. | React Native · Expo · Flutter · Dart |
 
-**Exploring** &nbsp; Applied AI for business workflows · IoT and connected devices
+<p>
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-394778?style=flat-square&amp;logo=php&amp;logoColor=white" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-202636?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" />
+  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-9A3412?style=flat-square&amp;logo=firebase&amp;logoColor=white" />
+  <img alt="React Native" src="https://img.shields.io/badge/React_Native-155E75?style=flat-square&amp;logo=react&amp;logoColor=white" />
+  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-1D4ED8?style=flat-square&amp;logo=flutter&amp;logoColor=white" />
+</p>
 
 ## Technology journey
 
-| Stage | What I added |
-| :--- | :--- |
-| **Java foundations** | Desktop application projects and hands-on Java exercises. |
-| **Business applications** | ERP, point-of-sale, and e-commerce workflows, with PHP and JavaScript for the web. |
-| **Web and mobile** | Next.js, Firebase authentication and access rules, plus cross-platform development with Expo and Flutter. |
+1. **Java desktop development.** Built desktop projects and learned Java through practical exercises such as Java Clock.
+2. **Business software for the web.** Moved into ERP, POS, and e-commerce workflows using PHP and JavaScript.
+3. **Cloud and mobile.** Added Next.js, Firebase authentication and data access rules, and mobile development with Expo and Flutter.
+
+**Exploring now** &nbsp; Applied AI for business workflows · IoT and connected devices
 
 ## Public projects
 
-| Project | What you can explore |
-| :--- | :--- |
-| **Epix ERP** | Business software for point of sale and enterprise resource planning. [Product website ↗](https://epixerp.com/) |
-| **teaProject** | An ERP project from my public archive. [Source code ↗](https://github.com/deepalsuranga/teaProject) |
-| **SystemManager Project** | A Java project from my public archive. [Source code ↗](https://github.com/deepalsuranga/SystemManager_project) |
-| **Hendricks System** | A project from my public archive. [Source code ↗](https://github.com/deepalsuranga/hendricks-system) |
-| **Java Clock** | An example of building a clock in Java. [Source code ↗](https://github.com/deepalsuranga/javaClock) |
+- **[teaProject](https://github.com/deepalsuranga/teaProject)** — ERP source code.
+- **[SystemManager Project](https://github.com/deepalsuranga/SystemManager_project)** — Java application from my public archive.
+- **[Java Clock](https://github.com/deepalsuranga/javaClock)** — A hands-on example of building a clock in Java.
 
-<div align="center">
-<a href="https://github.com/deepalsuranga?tab=repositories"><strong>Browse public repositories ↗</strong></a>
-</div>
+<details>
+<summary>More from my public archive</summary>
+
+- [Hendricks System](https://github.com/deepalsuranga/hendricks-system)
+- [Browse all public repositories](https://github.com/deepalsuranga?tab=repositories)
+
+</details>
